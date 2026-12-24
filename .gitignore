@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environments / dependency caches
+venv/
+vendor/
+.piptmp/
+.tmp/
+tmp_pip/
+pip-*/
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+
+# Upstream clone used for running experiments (fetched separately, see README)
+hallmark/
+
+# Working directories / duplicates of the published files
+work/
+提交包/
+文献调研_工作文件/
+旧稿_*.docx
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+~$*
+
+# Root-level copies of the files published under docs/
+TKDE25*.xlsx
+文献调研报告_*.docx
+文献调研报告_*.pdf
+课程论文_*.docx
+
+# Documents stay local and are not published in this repository
+docs/
